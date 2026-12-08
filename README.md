@@ -1,2 +1,1 @@
-bro stfu i am no one in this game haha
-just havin fun
+future millionaire by renting cars
